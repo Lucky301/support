@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1025">
+  <meta name="description" content="큐브 도우미 지원. 3×3 큐브 스캔, 풀이 안내, 기록과 영상 저장, 문제 해결 및 문의. Support for Cube Helper on iPhone.">
+  <title>큐브 도우미 지원 / Cube Helper Support</title>
+  <link rel="icon" href="app-icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="language.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <div class="brand">
+        <img src="app-icon.png" alt="" width="48" height="48">
+        <span lang="en">Cube Helper</span>
+      </div>
+      <nav class="languages" aria-label="언어 / Language">
+        <a href="#top-ko" data-language="ko" lang="ko">한국어</a>
+        <a href="#top-en" data-language="en" lang="en">English</a>
+      </nav>
+    </header>
+
+    <main>
+      <div id="top-ko" lang="ko" data-content="ko">
+        <div class="hero">
+          <h1>큐브 도우미 지원</h1>
+          <p class="intro">3×3 큐브의 6면을 iPhone 카메라로 읽고, 화면의 화살표를 따라 한 단계씩 맞춥니다.</p>
+          <p class="muted">iOS 17 이상이 설치된 iPhone에서 사용할 수 있습니다.</p>
+          <nav class="quick-links" aria-label="페이지 메뉴">
+            <a href="#start-ko">시작하기</a>
+            <a href="#scanning-ko">스캔 방식</a>
+            <a href="#records-ko">기록과 영상</a>
+            <a href="#faq-ko">문제 해결</a>
+            <a href="#contact-ko">문의</a>
+          </nav>
+        </div>
+
+        <section id="start-ko" class="section" aria-labelledby="start-heading-ko">
+          <h2 id="start-heading-ko">시작하기</h2>
+          <ol class="card steps">
+            <li>iPhone을 화면이 나를 향하도록 세우고, 뒤쪽 카메라가 큐브를 비추게 합니다. 밝고 고른 조명에서 시작하세요.</li>
+            <li>큐브의 한 면을 화면 격자에 맞춰 6면을 스캔합니다. 펼친 그림이 실제 큐브와 같은지 확인합니다.</li>
+            <li><strong>풀이 시작</strong>을 누르고 그림과 같은 자세로 큐브를 듭니다. <strong>시작</strong> 또는 <strong>녹화하며 시작</strong>을 누른 뒤 화살표 방향대로 돌립니다.</li>
+          </ol>
+        </section>
+
+        <section id="scanning-ko" class="section" aria-labelledby="scanning-heading-ko">
+          <h2 id="scanning-heading-ko">스캔 방식</h2>
+          <div class="grid">
+            <article class="card">
+              <h3>자유 스캔</h3>
+              <p>면을 아무 순서로 보여 주세요. <strong>자동 촬영</strong>이 켜져 있으면 격자 안에 큐브를 잠깐 멈춰 찍을 수 있습니다. 한 색으로 된 면은 촬영 버튼으로 찍으세요.</p>
+            </article>
+            <article class="card">
+              <h3>안내 스캔</h3>
+              <p>화면에 표시된 순서에 따라 큐브를 통째로 돌리면서 촬영 버튼으로 6면을 찍습니다. 거의 맞춘 큐브를 자유 스캔으로 읽기 어려울 때 이 방식을 써 보세요.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="records-ko" class="section" aria-labelledby="records-heading-ko">
+          <h2 id="records-heading-ko">기록과 영상</h2>
+          <p>후면 카메라의 <strong>AR</strong> 화면에서 <strong>녹화하며 시작</strong>을 누르면 무음으로 임시 녹화하고, 화면에 <strong>영상 녹화 중</strong>이 표시됩니다. 녹화 없이 풀려면 <strong>영상 녹화: 켜짐</strong>을 눌러 끈 뒤 <strong>시작</strong>을 누르세요.</p>
+          <p>완성 화면에서 <strong>영상 저장</strong>을 선택한 영상은 홈의 <strong>기록</strong> › <strong>저장한 영상</strong>에서 볼 수 있습니다. 재생 화면의 <strong>사진 앱에 저장</strong>을 누르면 원본이나 풀이 시간이 표시된 사본을 사진 보관함에 추가할 수 있습니다.</p>
+        </section>
+
+        <section id="faq-ko" class="section" aria-labelledby="faq-heading-ko">
+          <h2 id="faq-heading-ko">문제 해결</h2>
+          <details>
+            <summary>카메라를 사용할 수 없다고 나와요.</summary>
+            <p>카메라 안내 화면에서 <strong>설정 열기</strong>를 눌러 카메라 접근을 허용하세요. iPhone의 <strong>설정</strong> › <strong>개인정보 보호 및 보안</strong> › <strong>카메라</strong>에서도 변경할 수 있습니다.</p>
+          </details>
+          <details>
+            <summary>큐브 색이 다르게 읽히거나 풀 수 없다고 나와요.</summary>
+            <p>큐브를 살짝 기울여 빛 반사를 줄이고, 밝고 고른 조명에서 다시 찍으세요. 확인 화면에서 점이 표시된 칸부터 실제 색과 비교해 고칩니다. 가운데 칸이나 전체 면이 다르면 <strong>면 다시 찍기</strong>를 이용하세요. 색이 모두 맞다면 큐브의 조각이 잘못 끼워졌거나 꼭짓점이 비틀렸는지 확인하세요.</p>
+          </details>
+          <details>
+            <summary>돌렸는데 다음 단계로 넘어가지 않아요.</summary>
+            <p>자동 넘김은 후면 카메라의 <strong>AR</strong> 화면에서 작동합니다. 돌린 뒤 손을 치워 앞면이 격자 안에 보이게 하세요. 앞쪽 층만 돌리거나 큐브 전체를 눕히는 단계는 돌린 뒤 <strong>다음</strong>을 누릅니다.</p>
+          </details>
+          <details>
+            <summary>어디서 잘못 돌렸는지 모르겠어요.</summary>
+            <p>풀이 중 <strong>재인식</strong>을 누르고 큐브의 6면을 다시 보여 주세요. 앱이 지금 큐브 상태에 맞는 새 풀이를 안내합니다.</p>
+          </details>
+          <details>
+            <summary>완성했는데 최고 기록이 갱신되지 않았어요.</summary>
+            <p>최고 기록은 <strong>실수 방지</strong>와 <strong>짧게</strong> 방식의 인정된 풀이를 기준으로 합니다. 후면 카메라의 AR 화면에서 끝까지 안내를 따라가고, <strong>완성 확인</strong>에서 6면을 보여 주세요. 거의 맞춘 큐브로 시작하거나 카메라가 큐브를 놓친 경우에는 최고 기록에 반영되지 않을 수 있습니다.</p>
+          </details>
+          <details>
+            <summary>사진 앱에 영상을 저장할 수 없어요.</summary>
+            <p>내보내기 화면에서 <strong>설정 열기</strong>를 눌러 사진 추가를 허용한 뒤 다시 시도하세요. 사진 추가 권한 없이도 앱에 저장한 영상을 <strong>기록</strong>에서 볼 수 있습니다.</p>
+          </details>
+        </section>
+
+        <section id="contact-ko" class="section card" aria-labelledby="contact-heading-ko">
+          <h2 id="contact-heading-ko">문의</h2>
+          <p>문제가 발생한 화면과 상황, 스캔 또는 풀이 방식, iPhone 모델과 iOS 버전, 앱 버전을 알려 주세요. 화면을 첨부할 때는 개인정보를 가려 주세요.</p>
+          <p><a href="mailto:support@supracore.co.kr">support@supracore.co.kr</a></p>
+        </section>
+        <p><a href="privacy.html#ko">개인정보 처리방침</a></p>
+      </div>
+
+      <div id="top-en" lang="en" data-content="en">
+        <div class="hero">
+          <h1>Cube Helper Support</h1>
+          <p class="intro">Scan all six faces of a 3×3 cube with your iPhone camera, then follow the arrows one move at a time.</p>
+          <p class="muted">Requires an iPhone running iOS 17 or later.</p>
+          <nav class="quick-links" aria-label="On this page">
+            <a href="#start-en">Getting started</a>
+            <a href="#scanning-en">Scan modes</a>
+            <a href="#records-en">Records and videos</a>
+            <a href="#faq-en">Troubleshooting</a>
+            <a href="#contact-en">Contact</a>
+          </nav>
+        </div>
+
+        <section id="start-en" class="section" aria-labelledby="start-heading-en">
+          <h2 id="start-heading-en">Getting started</h2>
+          <ol class="card steps">
+            <li>Prop up your iPhone with the screen facing you and the rear camera pointed at the cube. Use bright, even lighting.</li>
+            <li>Fit one face at a time in the on-screen grid and scan all six faces. Compare the scanned layout with your cube.</li>
+            <li>Tap <strong>Solve</strong> and hold your cube as shown. Tap <strong>Start</strong> or <strong>Start &amp; Record</strong>, then turn in the direction of each arrow.</li>
+          </ol>
+        </section>
+
+        <section id="scanning-en" class="section" aria-labelledby="scanning-heading-en">
+          <h2 id="scanning-heading-en">Scan modes</h2>
+          <div class="grid">
+            <article class="card">
+              <h3>Free scan</h3>
+              <p>Show the six faces in any order. With <strong>Auto capture</strong> enabled, hold the cube steady in the grid to capture a face. Use the shutter button for a face with only one color.</p>
+            </article>
+            <article class="card">
+              <h3>Guided scan</h3>
+              <p>Use the shutter to capture each face, rotating the whole cube in the order shown on screen. Try this mode if Free scan has trouble reading an almost solved cube.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="records-en" class="section" aria-labelledby="records-heading-en">
+          <h2 id="records-heading-en">Records and videos</h2>
+          <p>In rear-camera <strong>AR</strong>, tap <strong>Start &amp; Record</strong> to make a temporary silent video. The screen shows <strong>Recording video</strong> while recording. To solve without recording, tap <strong>Recording on</strong> to turn it off, then tap <strong>Start</strong>.</p>
+          <p>Choose <strong>Save Video</strong> at the end to keep the video in <strong>Records</strong> › <strong>Saved Videos</strong> on the home screen. Tap <strong>Save to Photos</strong> in the video player to add a copy to your photo library, with or without the solve time shown.</p>
+        </section>
+
+        <section id="faq-en" class="section" aria-labelledby="faq-heading-en">
+          <h2 id="faq-heading-en">Troubleshooting</h2>
+          <details>
+            <summary>The camera is unavailable.</summary>
+            <p>Tap <strong>Open Settings</strong> on the camera permission screen and allow camera access. You can also change access in iPhone <strong>Settings</strong> › <strong>Privacy &amp; Security</strong> › <strong>Camera</strong>.</p>
+          </details>
+          <details>
+            <summary>The color readings are wrong or the cube can’t be solved.</summary>
+            <p>Tilt the cube slightly to reduce glare and rescan in bright, even light. On the review screen, check the marked squares against your real cube first. If a center or an entire face is wrong, use <strong>Retake face</strong>. If all colors match, check whether a piece was reassembled incorrectly or a corner was twisted.</p>
+          </details>
+          <details>
+            <summary>I made the turn, but the guide hasn’t advanced.</summary>
+            <p>Auto advance works with the rear camera in <strong>AR</strong>. After a turn, move your hand away so the front face is visible in the grid. Tap <strong>Next</strong> after a front-layer turn or a step that tilts the whole cube.</p>
+          </details>
+          <details>
+            <summary>I’m not sure where I made a wrong turn.</summary>
+            <p>Tap <strong>Recheck</strong> during the solve and show all six faces again. The app will start a new guide from your cube’s current state.</p>
+          </details>
+          <details>
+            <summary>I solved the cube, but my best time didn’t update.</summary>
+            <p>Best Times are based on eligible solves in <strong>Careful</strong> and <strong>Short</strong> modes. Follow the steps with the rear camera in AR and show all six faces during the <strong>Final check</strong>. An almost solved starting cube or a cube that goes out of view may keep a time from counting.</p>
+          </details>
+          <details>
+            <summary>I can’t save a video to Photos.</summary>
+            <p>Tap <strong>Open Settings</strong> on the export screen, allow photo additions, then try again. You can still watch your in-app videos in <strong>Records</strong> without that permission.</p>
+          </details>
+        </section>
+
+        <section id="contact-en" class="section card" aria-labelledby="contact-heading-en">
+          <h2 id="contact-heading-en">Contact</h2>
+          <p>Include what happened, the screen and scan or guide mode you were using, your iPhone model, iOS version and app version. Hide personal information in any screenshots you send.</p>
+          <p><a href="mailto:support@supracore.co.kr">support@supracore.co.kr</a></p>
+        </section>
+        <p><a href="privacy.html#en">Privacy Policy</a></p>
+      </div>
+    </main>
+
+    <footer>© 2026 Supracore</footer>
+  </div>
+</body>
+</html>
