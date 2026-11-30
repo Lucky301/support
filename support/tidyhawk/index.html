@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="TidyHawk 지원: Mac 캐시·개발 도구 흔적·AI 모델·큰 파일·중복 파일 정리, 폴더 접근 허락, Pro 구매 복원 및 문제 해결. Support for TidyHawk, a storage cleanup utility for Mac.">
-<title>TidyHawk — 지원 / Support</title>
+<title data-title-ko="TidyHawk — 지원" data-title-en="TidyHawk — Support">TidyHawk — 지원 / Support</title>
 <link rel="icon" href="app-icon.png">
 <style>
 *{box-sizing:border-box}
@@ -46,18 +46,20 @@ footer{border-top:1px solid #ffffff24;margin-top:44px;padding-top:22px;font-size
 @media(max-width:600px){.grid{grid-template-columns:1fr}.wrap{padding:20px 18px 48px}.card{padding:20px}.hero{padding-top:38px}header{align-items:flex-start}.langs{flex-wrap:wrap;justify-content:flex-end}h2{font-size:21px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero{animation:none}}
 </style>
+<noscript><style>.langs{display:none}</style></noscript>
+<script src="../language.js" defer blocking="render"></script>
 </head>
 <body>
 <main class="wrap">
 <header>
   <div class="brand"><img src="app-icon.png" alt="" width="48" height="48">TidyHawk</div>
   <div class="langs" role="group" aria-label="Language / 언어">
-    <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
-    <button type="button" data-lang="en" aria-pressed="false">English</button>
+    <button type="button" data-language="ko" lang="ko" aria-pressed="true">한국어</button>
+    <button type="button" data-language="en" lang="en" aria-pressed="false">English</button>
   </div>
 </header>
 
-<div id="content-ko" lang="ko">
+<div id="content-ko" data-content="ko" lang="ko">
   <div class="hero" id="top-ko">
     <div class="eyebrow">TIDYHAWK · 지원</div>
     <h1>먼저 살펴보고,<br>고른 것만 정리.</h1>
@@ -176,7 +178,7 @@ footer{border-top:1px solid #ffffff24;margin-top:44px;padding-top:22px;font-size
     <details><summary>중복 파일 화면에서 정리 버튼이 눌리지 않아요.</summary><p>어느 묶음의 파일을 모두 고르면 하나도 남지 않게 되므로 정리를 막습니다. 남길 파일의 선택을 풀어 주세요.</p></details>
     <details><summary>Docker나 시뮬레이터 용량이 큰데 왜 지워 주지 않나요?</summary><p>이런 데이터는 해당 도구가 직접 지워야 안전합니다. TidyHawk는 용량과 정리 명령을 보여 주고 복사만 하며, 명령은 내용을 확인한 뒤 터미널에서 직접 실행하세요.</p></details>
     <details><summary>Pro를 구매했는데 잠겨 있어요.</summary><p>구매한 Apple 계정으로 로그인했는지 확인하고, Pro 화면에서 ‘구매 복원’을 선택하세요. 네트워크 연결도 확인해 주세요. 계속 문제가 있으면 오류 문구와 앱·macOS 버전을 보내 주세요.</p></details>
-    <details><summary>파일이나 스캔 결과가 서버로 전송되나요?</summary><p>아니요. 스캔과 정리는 이 Mac 안에서 처리하며, 개발자는 서버를 운영하지 않습니다. 자세한 내용은 <a href="privacy.html">개인정보 처리방침</a>을 확인하세요.</p></details>
+    <details><summary>파일이나 스캔 결과가 서버로 전송되나요?</summary><p>아니요. 스캔과 정리는 이 Mac 안에서 처리하며, 개발자는 서버를 운영하지 않습니다. 자세한 내용은 <a href="privacy.html#ko">개인정보 처리방침</a>을 확인하세요.</p></details>
   </section>
 
   <section class="section card" id="contact-ko">
@@ -185,10 +187,10 @@ footer{border-top:1px solid #ffffff24;margin-top:44px;padding-top:22px;font-size
     <p><a href="mailto:support@supracore.co.kr">support@supracore.co.kr</a></p>
     <p class="muted">보통 2~3일 안에 답변드립니다.</p>
   </section>
-  <p><a href="privacy.html">개인정보 처리방침</a></p>
+  <p><a href="privacy.html#ko">개인정보 처리방침</a></p>
 </div>
 
-<div id="content-en" lang="en">
+<div id="content-en" data-content="en" lang="en">
   <div class="hero" id="top-en">
     <div class="eyebrow">TIDYHAWK · SUPPORT</div>
     <h1>Review first,<br>clean only what you choose.</h1>
@@ -307,7 +309,7 @@ footer{border-top:1px solid #ffffff24;margin-top:44px;padding-top:22px;font-size
     <details><summary>The clean button is disabled on Duplicate Files.</summary><p>When every copy in a set is selected, no copy would remain, so cleanup is blocked. Deselect the file you want to keep.</p></details>
     <details><summary>Docker or simulator data is large. Why doesn’t the app remove it?</summary><p>That data is safest when removed by the tool itself. TidyHawk shows the size and the cleanup command and only copies it; review it and run it in Terminal yourself.</p></details>
     <details><summary>I purchased Pro, but it still looks locked.</summary><p>Check that you are signed in with the Apple Account used for the purchase and choose Restore Purchases on the Pro screen. Check your network connection. If the issue persists, send us the error message and your app and macOS versions.</p></details>
-    <details><summary>Are my files or scan results uploaded?</summary><p>No. Scanning and cleanup run on this Mac, and the developer does not operate a server. See the <a href="privacy.html">Privacy Policy</a> for details.</p></details>
+    <details><summary>Are my files or scan results uploaded?</summary><p>No. Scanning and cleanup run on this Mac, and the developer does not operate a server. See the <a href="privacy.html#en">Privacy Policy</a> for details.</p></details>
   </section>
 
   <section class="section card" id="contact-en">
@@ -316,20 +318,10 @@ footer{border-top:1px solid #ffffff24;margin-top:44px;padding-top:22px;font-size
     <p><a href="mailto:support@supracore.co.kr">support@supracore.co.kr</a></p>
     <p class="muted">We usually reply within 2–3 days.</p>
   </section>
-  <p><a href="privacy.html">Privacy Policy</a></p>
+  <p><a href="privacy.html#en">Privacy Policy</a></p>
 </div>
 
-<footer>© 2026 SUPRACORE · TidyHawk · 업데이트 / Updated: 2026-11-11</footer>
+<footer>© 2026 SUPRACORE · TidyHawk · <span data-content="ko" lang="ko">업데이트</span> <span data-content="en" lang="en">Updated</span>: <time datetime="2026-11-11">2026-11-11</time></footer>
 </main>
-<script>
-function setLanguage(lang){
-  document.documentElement.lang=lang;
-  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
-  document.getElementById('content-ko').hidden=lang!=='ko';
-  document.getElementById('content-en').hidden=lang!=='en';
-}
-document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));
-setLanguage(location.hash.endsWith('-en')||(!location.hash&&navigator.language&&!navigator.language.startsWith('ko'))?'en':'ko');
-</script>
 </body>
 </html>

@@ -90,7 +90,8 @@ summary:focus-visible {
   color: var(--text);
 }
 
-.languages a[aria-current] {
+.languages a[aria-current],
+.quick-links a[data-language][aria-current] {
   border-color: var(--accent);
   background: var(--accent);
   color: var(--background);
